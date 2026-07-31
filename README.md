@@ -16,4 +16,3 @@ Paso	Consigna
 8	Incorporá una sección de experiencia o proyectos personales. Cada experiencia deberá tener un título y una breve descripción. Se recomienda utilizar la etiqueta article para organizar cada una.
 9	Agregá un enlace externo hacia un sitio relacionado con tu formación (por ejemplo, GitHub, LinkedIn, ANEP, UTEC o cualquier otra institución), configurándolo para que se abra en una nueva pestaña. Además, incorporá un enlace mediante mailto: y un enlace que permita volver al inicio de la página.
 10	Comprobá que todos los enlaces funcionen correctamente, que la imagen se visualice, que exista un único h1, que la estructura HTML sea válida y que todas las etiquetas estén correctamente abiertas y cerradas.
-Evaluación: la actividad se calificará con 1 punto cuando sea entregada correctamente dentro del plazo y con 0 puntos cuando no sea entregada, se presente fuera de plazo o no cumpla con los requisitos mínimos.
